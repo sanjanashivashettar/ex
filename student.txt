@@ -1,2 +1,4 @@
 name=sanajna
 age=20
+collge="nhce"
+branch="vse"
